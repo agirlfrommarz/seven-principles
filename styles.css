@@ -1,0 +1,57 @@
+body{
+    background-color:rgb(39, 40, 37);
+    color: blanchedalmond;
+}
+
+a{ 
+    color: rgb(109, 97, 97);
+}
+
+
+h1{
+    color: rgb(119, 30, 30);
+    font-family: "Grenze Gotisch", serif;
+    font-size: 72px;
+    line-height: 85%;
+    letter-spacing: 3px;
+
+ }
+
+
+em{
+    color: rgb(112, 99, 76);
+
+}
+
+h2{
+    background-color: rgb(72, 66, 57);
+    border-radius: 75%;
+
+
+
+}
+h3{
+    color: rgb(138, 97, 47);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h4{
+    color:rgb(139, 97, 47);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main{
+     max-width: 575px;
+     margin-left:auto;
+     margin-right: auto;
+    
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+
+
+
