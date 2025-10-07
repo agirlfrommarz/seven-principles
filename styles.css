@@ -1,11 +1,13 @@
 body{
     background-color:rgb(39, 40, 37);
     color: blanchedalmond;
+    
 }
 
 a{ 
     color: rgb(109, 97, 97);
 }
+
 
 
 h1{
@@ -52,6 +54,14 @@ body{
 
 }
 
-
+img {
+    max-width: 100%;
+    border-radius: 32px;
+    margin-top: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 100%;
+}
 
 
